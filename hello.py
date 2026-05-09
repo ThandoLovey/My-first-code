@@ -1,1 +1,1 @@
-Hello i am Thando and this is my first code on Github
+("Hello,this is my first code")
